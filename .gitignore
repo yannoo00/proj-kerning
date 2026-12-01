@@ -1,0 +1,6 @@
+# Contains a personal MSW access token
+.mcp.json
+
+# Machine-local settings and logs
+.claude/settings.local.json
+.mswai/logs/
