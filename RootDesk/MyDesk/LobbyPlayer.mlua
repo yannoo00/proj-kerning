@@ -1,0 +1,29 @@
+@Component
+script LobbyPlayer extends Component
+
+	property number lobbyZoom = 250
+
+	@ExecSpace("ClientOnly")
+	method void OnBeginPlay()
+		self:ApplyZoom(self.Entity.CurrentMapName)
+	end
+
+	@ExecSpace("ClientOnly")
+	method void ApplyZoom(string mapName)
+		if self.Entity ~= _UserService.LocalPlayer then
+			return
+		end
+		local zoom = 100
+		if mapName == "Lobby" then
+			zoom = self.lobbyZoom
+		end
+		self.Entity.CameraComponent.ZoomRatio = zoom
+	end
+
+	@ExecSpace("ClientOnly")
+	@EventSender("Self")
+	handler HandleEntityMapChangedEvent(EntityMapChangedEvent event)
+		self:ApplyZoom(event.NewMap.Name)
+	end
+
+end

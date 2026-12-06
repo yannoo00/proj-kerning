@@ -1,0 +1,1530 @@
+{
+  "Id": "",
+  "GameId": "",
+  "EntryKey": "map://reinforcement",
+  "ContentType": "x-mod/map",
+  "Content": "",
+  "Usage": 0,
+  "UsePublish": 1,
+  "UseService": 0,
+  "CoreVersion": "26.11.0.0",
+  "StudioVersion": "0.1.0.0",
+  "DynamicLoading": 0,
+  "ContentProto": {
+    "Use": "Binary",
+    "Entities": [
+      {
+        "id": "329098ec-257b-4c96-98b3-c7ba5bf7a1cf",
+        "path": "/maps/reinforcement",
+        "componentNames": "MOD.Core.MapComponent,MOD.Core.FootholdComponent",
+        "jsonString": {
+          "name": "reinforcement",
+          "path": "/maps/reinforcement",
+          "nameEditable": false,
+          "enable": true,
+          "visible": true,
+          "localize": false,
+          "displayOrder": 0,
+          "pathConstraints": "//",
+          "revision": 1,
+          "modelId": null,
+          "@components": [
+            {
+              "@type": "MOD.Core.MapComponent",
+              "IsInstanceMap": false,
+              "TileMapMode": 0,
+              "Enable": true
+            },
+            {
+              "@type": "MOD.Core.FootholdComponent",
+              "FootholdsByLayer": {
+                "1": [
+                  {
+                    "Length": 3.86000013,
+                    "NextFootholdId": 0,
+                    "PreviousFootholdId": 0,
+                    "groupID": 1,
+                    "layer": 1,
+                    "sortingLayerName": "MapLayer0",
+                    "attribute": {
+                      "walk": 1.0,
+                      "force": 0.0,
+                      "drag": 1.0,
+                      "isBlockVertical": false,
+                      "isDynamic": false,
+                      "isCustomFoothold": true,
+                      "inertiaOption": 0
+                    },
+                    "OwnerId": "e25a2ae7-85e8-4e1a-8cea-813646a90225",
+                    "Id": 1,
+                    "StartPoint": {
+                      "x": -4.7416,
+                      "y": 0.4122
+                    },
+                    "EndPoint": {
+                      "x": -0.8816,
+                      "y": 0.4122
+                    },
+                    "Variance": {
+                      "x": 1.0,
+                      "y": 0.0
+                    }
+                  },
+                  {
+                    "Length": 1.2700001,
+                    "NextFootholdId": 0,
+                    "PreviousFootholdId": 0,
+                    "groupID": 2,
+                    "layer": 1,
+                    "sortingLayerName": "MapLayer0",
+                    "attribute": {
+                      "walk": 1.0,
+                      "force": 0.0,
+                      "drag": 1.0,
+                      "isBlockVertical": false,
+                      "isDynamic": false,
+                      "isCustomFoothold": true,
+                      "inertiaOption": 0
+                    },
+                    "OwnerId": "e25a2ae7-85e8-4e1a-8cea-813646a90225",
+                    "Id": 2,
+                    "StartPoint": {
+                      "x": -2.7016,
+                      "y": 0.6522
+                    },
+                    "EndPoint": {
+                      "x": -1.4316,
+                      "y": 0.6522
+                    },
+                    "Variance": {
+                      "x": 1.0,
+                      "y": 0.0
+                    }
+                  },
+                  {
+                    "Length": 1.27,
+                    "NextFootholdId": 0,
+                    "PreviousFootholdId": 0,
+                    "groupID": 3,
+                    "layer": 1,
+                    "sortingLayerName": "MapLayer0",
+                    "attribute": {
+                      "walk": 1.0,
+                      "force": 0.0,
+                      "drag": 1.0,
+                      "isBlockVertical": false,
+                      "isDynamic": false,
+                      "isCustomFoothold": true,
+                      "inertiaOption": 0
+                    },
+                    "OwnerId": "e25a2ae7-85e8-4e1a-8cea-813646a90225",
+                    "Id": 3,
+                    "StartPoint": {
+                      "x": -2.4916,
+                      "y": 0.8622
+                    },
+                    "EndPoint": {
+                      "x": -1.2216,
+                      "y": 0.8622
+                    },
+                    "Variance": {
+                      "x": 1.0,
+                      "y": 0.0
+                    }
+                  },
+                  {
+                    "Length": 1.27,
+                    "NextFootholdId": 0,
+                    "PreviousFootholdId": 0,
+                    "groupID": 4,
+                    "layer": 1,
+                    "sortingLayerName": "MapLayer0",
+                    "attribute": {
+                      "walk": 1.0,
+                      "force": 0.0,
+                      "drag": 1.0,
+                      "isBlockVertical": false,
+                      "isDynamic": false,
+                      "isCustomFoothold": true,
+                      "inertiaOption": 0
+                    },
+                    "OwnerId": "e25a2ae7-85e8-4e1a-8cea-813646a90225",
+                    "Id": 4,
+                    "StartPoint": {
+                      "x": -2.2816,
+                      "y": 1.0722
+                    },
+                    "EndPoint": {
+                      "x": -1.0116,
+                      "y": 1.0722
+                    },
+                    "Variance": {
+                      "x": 1.0,
+                      "y": 0.0
+                    }
+                  },
+                  {
+                    "Length": 0.6199999,
+                    "NextFootholdId": 0,
+                    "PreviousFootholdId": 0,
+                    "groupID": 5,
+                    "layer": 1,
+                    "sortingLayerName": "MapLayer0",
+                    "attribute": {
+                      "walk": 1.0,
+                      "force": 0.0,
+                      "drag": 1.0,
+                      "isBlockVertical": false,
+                      "isDynamic": false,
+                      "isCustomFoothold": true,
+                      "inertiaOption": 0
+                    },
+                    "OwnerId": "e25a2ae7-85e8-4e1a-8cea-813646a90225",
+                    "Id": 5,
+                    "StartPoint": {
+                      "x": -4.1116,
+                      "y": 0.6222
+                    },
+                    "EndPoint": {
+                      "x": -3.4916,
+                      "y": 0.6222
+                    },
+                    "Variance": {
+                      "x": 1.0,
+                      "y": 0.0
+                    }
+                  },
+                  {
+                    "Length": 2.98000026,
+                    "NextFootholdId": 0,
+                    "PreviousFootholdId": 0,
+                    "groupID": 6,
+                    "layer": 1,
+                    "sortingLayerName": "MapLayer0",
+                    "attribute": {
+                      "walk": 1.0,
+                      "force": 0.0,
+                      "drag": 1.0,
+                      "isBlockVertical": false,
+                      "isDynamic": false,
+                      "isCustomFoothold": true,
+                      "inertiaOption": 0
+                    },
+                    "OwnerId": "e25a2ae7-85e8-4e1a-8cea-813646a90225",
+                    "Id": 6,
+                    "StartPoint": {
+                      "x": -5.5616,
+                      "y": 1.5822
+                    },
+                    "EndPoint": {
+                      "x": -2.5816,
+                      "y": 1.5822
+                    },
+                    "Variance": {
+                      "x": 1.0,
+                      "y": 0.0
+                    }
+                  },
+                  {
+                    "Length": 0.859999657,
+                    "NextFootholdId": 0,
+                    "PreviousFootholdId": 0,
+                    "groupID": 7,
+                    "layer": 1,
+                    "sortingLayerName": "MapLayer0",
+                    "attribute": {
+                      "walk": 1.0,
+                      "force": 0.0,
+                      "drag": 1.0,
+                      "isBlockVertical": false,
+                      "isDynamic": false,
+                      "isCustomFoothold": true,
+                      "inertiaOption": 0
+                    },
+                    "OwnerId": "e25a2ae7-85e8-4e1a-8cea-813646a90225",
+                    "Id": 7,
+                    "StartPoint": {
+                      "x": -5.2316,
+                      "y": 2.2122
+                    },
+                    "EndPoint": {
+                      "x": -4.3716,
+                      "y": 2.2122
+                    },
+                    "Variance": {
+                      "x": 1.0,
+                      "y": 0.0
+                    }
+                  },
+                  {
+                    "Length": 0.9400003,
+                    "NextFootholdId": 0,
+                    "PreviousFootholdId": 0,
+                    "groupID": 8,
+                    "layer": 1,
+                    "sortingLayerName": "MapLayer0",
+                    "attribute": {
+                      "walk": 1.0,
+                      "force": 0.0,
+                      "drag": 1.0,
+                      "isBlockVertical": false,
+                      "isDynamic": false,
+                      "isCustomFoothold": true,
+                      "inertiaOption": 0
+                    },
+                    "OwnerId": "e25a2ae7-85e8-4e1a-8cea-813646a90225",
+                    "Id": 8,
+                    "StartPoint": {
+                      "x": -4.0816,
+                      "y": 2.0922
+                    },
+                    "EndPoint": {
+                      "x": -3.1416,
+                      "y": 2.0922
+                    },
+                    "Variance": {
+                      "x": 1.0,
+                      "y": 0.0
+                    }
+                  },
+                  {
+                    "Length": 0.72,
+                    "NextFootholdId": 0,
+                    "PreviousFootholdId": 0,
+                    "groupID": 9,
+                    "layer": 1,
+                    "sortingLayerName": "MapLayer0",
+                    "attribute": {
+                      "walk": 1.0,
+                      "force": 0.0,
+                      "drag": 1.0,
+                      "isBlockVertical": false,
+                      "isDynamic": false,
+                      "isCustomFoothold": true,
+                      "inertiaOption": 0
+                    },
+                    "OwnerId": "e25a2ae7-85e8-4e1a-8cea-813646a90225",
+                    "Id": 9,
+                    "StartPoint": {
+                      "x": -3.9116,
+                      "y": 2.4922
+                    },
+                    "EndPoint": {
+                      "x": -3.1916,
+                      "y": 2.4922
+                    },
+                    "Variance": {
+                      "x": 1.0,
+                      "y": 0.0
+                    }
+                  },
+                  {
+                    "Length": 2.75999975,
+                    "NextFootholdId": 0,
+                    "PreviousFootholdId": 0,
+                    "groupID": 10,
+                    "layer": 1,
+                    "sortingLayerName": "MapLayer0",
+                    "attribute": {
+                      "walk": 1.0,
+                      "force": 0.0,
+                      "drag": 1.0,
+                      "isBlockVertical": false,
+                      "isDynamic": false,
+                      "isCustomFoothold": true,
+                      "inertiaOption": 0
+                    },
+                    "OwnerId": "e25a2ae7-85e8-4e1a-8cea-813646a90225",
+                    "Id": 10,
+                    "StartPoint": {
+                      "x": -7.7516,
+                      "y": 1.0722
+                    },
+                    "EndPoint": {
+                      "x": -4.9916,
+                      "y": 1.0722
+                    },
+                    "Variance": {
+                      "x": 1.0,
+                      "y": 0.0
+                    }
+                  },
+                  {
+                    "Length": 1.0,
+                    "NextFootholdId": 0,
+                    "PreviousFootholdId": 0,
+                    "groupID": 11,
+                    "layer": 1,
+                    "sortingLayerName": "MapLayer0",
+                    "attribute": {
+                      "walk": 1.0,
+                      "force": 0.0,
+                      "drag": 1.0,
+                      "isBlockVertical": false,
+                      "isDynamic": false,
+                      "isCustomFoothold": true,
+                      "inertiaOption": 0
+                    },
+                    "OwnerId": "e25a2ae7-85e8-4e1a-8cea-813646a90225",
+                    "Id": 11,
+                    "StartPoint": {
+                      "x": -7.7316,
+                      "y": 2.2922
+                    },
+                    "EndPoint": {
+                      "x": -6.7316,
+                      "y": 2.2922
+                    },
+                    "Variance": {
+                      "x": 1.0,
+                      "y": 0.0
+                    }
+                  },
+                  {
+                    "Length": 1.0,
+                    "NextFootholdId": 0,
+                    "PreviousFootholdId": 0,
+                    "groupID": 12,
+                    "layer": 1,
+                    "sortingLayerName": "MapLayer0",
+                    "attribute": {
+                      "walk": 1.0,
+                      "force": 0.0,
+                      "drag": 1.0,
+                      "isBlockVertical": false,
+                      "isDynamic": false,
+                      "isCustomFoothold": true,
+                      "inertiaOption": 0
+                    },
+                    "OwnerId": "e25a2ae7-85e8-4e1a-8cea-813646a90225",
+                    "Id": 12,
+                    "StartPoint": {
+                      "x": -6.6216,
+                      "y": 2.2922
+                    },
+                    "EndPoint": {
+                      "x": -5.6216,
+                      "y": 2.2922
+                    },
+                    "Variance": {
+                      "x": 1.0,
+                      "y": 0.0
+                    }
+                  },
+                  {
+                    "Length": 1.0,
+                    "NextFootholdId": 0,
+                    "PreviousFootholdId": 0,
+                    "groupID": 13,
+                    "layer": 1,
+                    "sortingLayerName": "MapLayer0",
+                    "attribute": {
+                      "walk": 1.0,
+                      "force": 0.0,
+                      "drag": 1.0,
+                      "isBlockVertical": false,
+                      "isDynamic": false,
+                      "isCustomFoothold": true,
+                      "inertiaOption": 0
+                    },
+                    "OwnerId": "e25a2ae7-85e8-4e1a-8cea-813646a90225",
+                    "Id": 13,
+                    "StartPoint": {
+                      "x": -7.7316,
+                      "y": 1.7122
+                    },
+                    "EndPoint": {
+                      "x": -6.7316,
+                      "y": 1.7122
+                    },
+                    "Variance": {
+                      "x": 1.0,
+                      "y": 0.0
+                    }
+                  },
+                  {
+                    "Length": 1.0,
+                    "NextFootholdId": 0,
+                    "PreviousFootholdId": 0,
+                    "groupID": 14,
+                    "layer": 1,
+                    "sortingLayerName": "MapLayer0",
+                    "attribute": {
+                      "walk": 1.0,
+                      "force": 0.0,
+                      "drag": 1.0,
+                      "isBlockVertical": false,
+                      "isDynamic": false,
+                      "isCustomFoothold": true,
+                      "inertiaOption": 0
+                    },
+                    "OwnerId": "e25a2ae7-85e8-4e1a-8cea-813646a90225",
+                    "Id": 14,
+                    "StartPoint": {
+                      "x": -6.6216,
+                      "y": 1.7122
+                    },
+                    "EndPoint": {
+                      "x": -5.6216,
+                      "y": 1.7122
+                    },
+                    "Variance": {
+                      "x": 1.0,
+                      "y": 0.0
+                    }
+                  },
+                  {
+                    "Length": 6.81,
+                    "NextFootholdId": 16,
+                    "PreviousFootholdId": 0,
+                    "groupID": 15,
+                    "layer": 1,
+                    "sortingLayerName": "MapLayer0",
+                    "attribute": {
+                      "walk": 1.0,
+                      "force": 0.0,
+                      "drag": 1.0,
+                      "isBlockVertical": false,
+                      "isDynamic": false,
+                      "isCustomFoothold": true,
+                      "inertiaOption": 0
+                    },
+                    "OwnerId": "e25a2ae7-85e8-4e1a-8cea-813646a90225",
+                    "Id": 15,
+                    "StartPoint": {
+                      "x": -7.7616,
+                      "y": 3.6022
+                    },
+                    "EndPoint": {
+                      "x": -7.7616,
+                      "y": -3.2078
+                    },
+                    "Variance": {
+                      "x": 0.0,
+                      "y": -1.0
+                    }
+                  },
+                  {
+                    "Length": 6.89,
+                    "NextFootholdId": 17,
+                    "PreviousFootholdId": 15,
+                    "groupID": 15,
+                    "layer": 1,
+                    "sortingLayerName": "MapLayer0",
+                    "attribute": {
+                      "walk": 1.0,
+                      "force": 0.0,
+                      "drag": 1.0,
+                      "isBlockVertical": false,
+                      "isDynamic": false,
+                      "isCustomFoothold": true,
+                      "inertiaOption": 0
+                    },
+                    "OwnerId": "e25a2ae7-85e8-4e1a-8cea-813646a90225",
+                    "Id": 16,
+                    "StartPoint": {
+                      "x": -7.7616,
+                      "y": -3.2078
+                    },
+                    "EndPoint": {
+                      "x": -0.8716,
+                      "y": -3.2078
+                    },
+                    "Variance": {
+                      "x": 1.0,
+                      "y": 0.0
+                    }
+                  },
+                  {
+                    "Length": 6.05,
+                    "NextFootholdId": 0,
+                    "PreviousFootholdId": 16,
+                    "groupID": 15,
+                    "layer": 1,
+                    "sortingLayerName": "MapLayer0",
+                    "attribute": {
+                      "walk": 1.0,
+                      "force": 0.0,
+                      "drag": 1.0,
+                      "isBlockVertical": false,
+                      "isDynamic": false,
+                      "isCustomFoothold": true,
+                      "inertiaOption": 0
+                    },
+                    "OwnerId": "e25a2ae7-85e8-4e1a-8cea-813646a90225",
+                    "Id": 17,
+                    "StartPoint": {
+                      "x": -0.8716,
+                      "y": -3.2078
+                    },
+                    "EndPoint": {
+                      "x": -0.8716,
+                      "y": 2.8422
+                    },
+                    "Variance": {
+                      "x": 0.0,
+                      "y": 1.0
+                    }
+                  },
+                  {
+                    "Length": 2.75999975,
+                    "NextFootholdId": 0,
+                    "PreviousFootholdId": 0,
+                    "groupID": 16,
+                    "layer": 1,
+                    "sortingLayerName": "MapLayer0",
+                    "attribute": {
+                      "walk": 1.0,
+                      "force": 0.0,
+                      "drag": 1.0,
+                      "isBlockVertical": false,
+                      "isDynamic": false,
+                      "isCustomFoothold": true,
+                      "inertiaOption": 0
+                    },
+                    "OwnerId": "e25a2ae7-85e8-4e1a-8cea-813646a90225",
+                    "Id": 18,
+                    "StartPoint": {
+                      "x": -7.7516,
+                      "y": -0.1278
+                    },
+                    "EndPoint": {
+                      "x": -4.9916,
+                      "y": -0.1278
+                    },
+                    "Variance": {
+                      "x": 1.0,
+                      "y": 0.0
+                    }
+                  },
+                  {
+                    "Length": 2.75999975,
+                    "NextFootholdId": 0,
+                    "PreviousFootholdId": 0,
+                    "groupID": 17,
+                    "layer": 1,
+                    "sortingLayerName": "MapLayer0",
+                    "attribute": {
+                      "walk": 1.0,
+                      "force": 0.0,
+                      "drag": 1.0,
+                      "isBlockVertical": false,
+                      "isDynamic": false,
+                      "isCustomFoothold": true,
+                      "inertiaOption": 0
+                    },
+                    "OwnerId": "e25a2ae7-85e8-4e1a-8cea-813646a90225",
+                    "Id": 19,
+                    "StartPoint": {
+                      "x": -7.7516,
+                      "y": -1.3278
+                    },
+                    "EndPoint": {
+                      "x": -4.9916,
+                      "y": -1.3278
+                    },
+                    "Variance": {
+                      "x": 1.0,
+                      "y": 0.0
+                    }
+                  },
+                  {
+                    "Length": 0.3699999,
+                    "NextFootholdId": 0,
+                    "PreviousFootholdId": 0,
+                    "groupID": 18,
+                    "layer": 1,
+                    "sortingLayerName": "MapLayer0",
+                    "attribute": {
+                      "walk": 1.0,
+                      "force": 0.0,
+                      "drag": 1.0,
+                      "isBlockVertical": false,
+                      "isDynamic": false,
+                      "isCustomFoothold": true,
+                      "inertiaOption": 0
+                    },
+                    "OwnerId": "e25a2ae7-85e8-4e1a-8cea-813646a90225",
+                    "Id": 20,
+                    "StartPoint": {
+                      "x": -7.7116,
+                      "y": 0.4022
+                    },
+                    "EndPoint": {
+                      "x": -7.3416,
+                      "y": 0.4022
+                    },
+                    "Variance": {
+                      "x": 1.0,
+                      "y": 0.0
+                    }
+                  },
+                  {
+                    "Length": 0.729999542,
+                    "NextFootholdId": 0,
+                    "PreviousFootholdId": 0,
+                    "groupID": 19,
+                    "layer": 1,
+                    "sortingLayerName": "MapLayer0",
+                    "attribute": {
+                      "walk": 1.0,
+                      "force": 0.0,
+                      "drag": 1.0,
+                      "isBlockVertical": false,
+                      "isDynamic": false,
+                      "isCustomFoothold": true,
+                      "inertiaOption": 0
+                    },
+                    "OwnerId": "e25a2ae7-85e8-4e1a-8cea-813646a90225",
+                    "Id": 21,
+                    "StartPoint": {
+                      "x": -7.5216,
+                      "y": -0.6878
+                    },
+                    "EndPoint": {
+                      "x": -6.7916,
+                      "y": -0.6878
+                    },
+                    "Variance": {
+                      "x": 1.0,
+                      "y": 0.0
+                    }
+                  },
+                  {
+                    "Length": 0.559999943,
+                    "NextFootholdId": 23,
+                    "PreviousFootholdId": 0,
+                    "groupID": 20,
+                    "layer": 1,
+                    "sortingLayerName": "MapLayer0",
+                    "attribute": {
+                      "walk": 1.0,
+                      "force": 0.0,
+                      "drag": 1.0,
+                      "isBlockVertical": false,
+                      "isDynamic": false,
+                      "isCustomFoothold": true,
+                      "inertiaOption": 0
+                    },
+                    "OwnerId": "e25a2ae7-85e8-4e1a-8cea-813646a90225",
+                    "Id": 22,
+                    "StartPoint": {
+                      "x": -6.6616,
+                      "y": -0.9878
+                    },
+                    "EndPoint": {
+                      "x": -6.1016,
+                      "y": -0.9878
+                    },
+                    "Variance": {
+                      "x": 1.0,
+                      "y": 0.0
+                    }
+                  },
+                  {
+                    "Length": 0.410000324,
+                    "NextFootholdId": 0,
+                    "PreviousFootholdId": 22,
+                    "groupID": 20,
+                    "layer": 1,
+                    "sortingLayerName": "MapLayer0",
+                    "attribute": {
+                      "walk": 1.0,
+                      "force": 0.0,
+                      "drag": 1.0,
+                      "isBlockVertical": false,
+                      "isDynamic": false,
+                      "isCustomFoothold": true,
+                      "inertiaOption": 0
+                    },
+                    "OwnerId": "e25a2ae7-85e8-4e1a-8cea-813646a90225",
+                    "Id": 23,
+                    "StartPoint": {
+                      "x": -6.1016,
+                      "y": -1.0278
+                    },
+                    "EndPoint": {
+                      "x": -5.6916,
+                      "y": -1.0278
+                    },
+                    "Variance": {
+                      "x": 1.0,
+                      "y": 0.0
+                    }
+                  },
+                  {
+                    "Length": 1.29,
+                    "NextFootholdId": 0,
+                    "PreviousFootholdId": 0,
+                    "groupID": 21,
+                    "layer": 1,
+                    "sortingLayerName": "MapLayer0",
+                    "attribute": {
+                      "walk": 1.0,
+                      "force": 0.0,
+                      "drag": 1.0,
+                      "isBlockVertical": false,
+                      "isDynamic": false,
+                      "isCustomFoothold": true,
+                      "inertiaOption": 0
+                    },
+                    "OwnerId": "e25a2ae7-85e8-4e1a-8cea-813646a90225",
+                    "Id": 24,
+                    "StartPoint": {
+                      "x": -7.6116,
+                      "y": -2.7078
+                    },
+                    "EndPoint": {
+                      "x": -6.3216,
+                      "y": -2.7078
+                    },
+                    "Variance": {
+                      "x": 1.0,
+                      "y": 0.0
+                    }
+                  },
+                  {
+                    "Length": 0.8300004,
+                    "NextFootholdId": 0,
+                    "PreviousFootholdId": 0,
+                    "groupID": 22,
+                    "layer": 1,
+                    "sortingLayerName": "MapLayer0",
+                    "attribute": {
+                      "walk": 1.0,
+                      "force": 0.0,
+                      "drag": 1.0,
+                      "isBlockVertical": false,
+                      "isDynamic": false,
+                      "isCustomFoothold": true,
+                      "inertiaOption": 0
+                    },
+                    "OwnerId": "e25a2ae7-85e8-4e1a-8cea-813646a90225",
+                    "Id": 25,
+                    "StartPoint": {
+                      "x": -7.3516,
+                      "y": -2.1978
+                    },
+                    "EndPoint": {
+                      "x": -6.5216,
+                      "y": -2.1978
+                    },
+                    "Variance": {
+                      "x": 1.0,
+                      "y": 0.0
+                    }
+                  },
+                  {
+                    "Length": 0.930000067,
+                    "NextFootholdId": 0,
+                    "PreviousFootholdId": 0,
+                    "groupID": 23,
+                    "layer": 1,
+                    "sortingLayerName": "MapLayer0",
+                    "attribute": {
+                      "walk": 1.0,
+                      "force": 0.0,
+                      "drag": 1.0,
+                      "isBlockVertical": false,
+                      "isDynamic": false,
+                      "isCustomFoothold": true,
+                      "inertiaOption": 0
+                    },
+                    "OwnerId": "e25a2ae7-85e8-4e1a-8cea-813646a90225",
+                    "Id": 26,
+                    "StartPoint": {
+                      "x": -4.7216,
+                      "y": -2.9778
+                    },
+                    "EndPoint": {
+                      "x": -3.7916,
+                      "y": -2.9778
+                    },
+                    "Variance": {
+                      "x": 1.0,
+                      "y": 0.0
+                    }
+                  },
+                  {
+                    "Length": 1.48,
+                    "NextFootholdId": 0,
+                    "PreviousFootholdId": 0,
+                    "groupID": 24,
+                    "layer": 1,
+                    "sortingLayerName": "MapLayer0",
+                    "attribute": {
+                      "walk": 1.0,
+                      "force": 0.0,
+                      "drag": 1.0,
+                      "isBlockVertical": false,
+                      "isDynamic": false,
+                      "isCustomFoothold": true,
+                      "inertiaOption": 0
+                    },
+                    "OwnerId": "e25a2ae7-85e8-4e1a-8cea-813646a90225",
+                    "Id": 27,
+                    "StartPoint": {
+                      "x": -3.6316,
+                      "y": -1.7378
+                    },
+                    "EndPoint": {
+                      "x": -2.1516,
+                      "y": -1.7378
+                    },
+                    "Variance": {
+                      "x": 1.0,
+                      "y": 0.0
+                    }
+                  },
+                  {
+                    "Length": 0.460001,
+                    "NextFootholdId": 29,
+                    "PreviousFootholdId": 31,
+                    "groupID": 25,
+                    "layer": 1,
+                    "sortingLayerName": "MapLayer0",
+                    "attribute": {
+                      "walk": 1.0,
+                      "force": 0.0,
+                      "drag": 1.0,
+                      "isBlockVertical": false,
+                      "isDynamic": false,
+                      "isCustomFoothold": true,
+                      "inertiaOption": 0
+                    },
+                    "OwnerId": "11272692-ff19-408c-a63a-e8a37355cd0f",
+                    "Id": 28,
+                    "StartPoint": {
+                      "x": -16.2455,
+                      "y": -0.6514
+                    },
+                    "EndPoint": {
+                      "x": -15.7855,
+                      "y": -0.6514
+                    },
+                    "Variance": {
+                      "x": 1.0,
+                      "y": 0.0
+                    }
+                  },
+                  {
+                    "Length": 0.68,
+                    "NextFootholdId": 0,
+                    "PreviousFootholdId": 28,
+                    "groupID": 25,
+                    "layer": 1,
+                    "sortingLayerName": "MapLayer0",
+                    "attribute": {
+                      "walk": 1.0,
+                      "force": 0.0,
+                      "drag": 1.0,
+                      "isBlockVertical": false,
+                      "isDynamic": false,
+                      "isCustomFoothold": true,
+                      "inertiaOption": 0
+                    },
+                    "OwnerId": "11272692-ff19-408c-a63a-e8a37355cd0f",
+                    "Id": 29,
+                    "StartPoint": {
+                      "x": -15.7855,
+                      "y": -0.6514
+                    },
+                    "EndPoint": {
+                      "x": -15.7855,
+                      "y": 0.0286
+                    },
+                    "Variance": {
+                      "x": 0.0,
+                      "y": 1.0
+                    }
+                  },
+                  {
+                    "Length": 0.460001,
+                    "NextFootholdId": 0,
+                    "PreviousFootholdId": 0,
+                    "groupID": 26,
+                    "layer": 1,
+                    "sortingLayerName": "MapLayer0",
+                    "attribute": {
+                      "walk": 1.0,
+                      "force": 0.0,
+                      "drag": 1.0,
+                      "isBlockVertical": false,
+                      "isDynamic": false,
+                      "isCustomFoothold": true,
+                      "inertiaOption": 0
+                    },
+                    "OwnerId": "11272692-ff19-408c-a63a-e8a37355cd0f",
+                    "Id": 30,
+                    "StartPoint": {
+                      "x": -16.2455,
+                      "y": 0.0286
+                    },
+                    "EndPoint": {
+                      "x": -15.7855,
+                      "y": 0.0286
+                    },
+                    "Variance": {
+                      "x": 1.0,
+                      "y": 0.0
+                    }
+                  },
+                  {
+                    "Length": 0.68,
+                    "NextFootholdId": 28,
+                    "PreviousFootholdId": 0,
+                    "groupID": 25,
+                    "layer": 1,
+                    "sortingLayerName": "MapLayer0",
+                    "attribute": {
+                      "walk": 1.0,
+                      "force": 0.0,
+                      "drag": 1.0,
+                      "isBlockVertical": false,
+                      "isDynamic": false,
+                      "isCustomFoothold": true,
+                      "inertiaOption": 0
+                    },
+                    "OwnerId": "11272692-ff19-408c-a63a-e8a37355cd0f",
+                    "Id": 31,
+                    "StartPoint": {
+                      "x": -16.2455,
+                      "y": 0.0286
+                    },
+                    "EndPoint": {
+                      "x": -16.2455,
+                      "y": -0.6514
+                    },
+                    "Variance": {
+                      "x": 0.0,
+                      "y": -1.0
+                    }
+                  }
+                ]
+              },
+              "Enable": true
+            }
+          ],
+          "@version": 1
+        }
+      },
+      {
+        "id": "6cbe7e78-327e-4e92-8a17-bfbb6e4d4567",
+        "path": "/maps/reinforcement/Background",
+        "componentNames": "MOD.Core.BackgroundComponent",
+        "jsonString": {
+          "name": "Background",
+          "path": "/maps/reinforcement/Background",
+          "nameEditable": false,
+          "enable": true,
+          "visible": true,
+          "localize": false,
+          "displayOrder": 0,
+          "pathConstraints": "///",
+          "revision": 1,
+          "modelId": null,
+          "@components": [
+            {
+              "@type": "MOD.Core.BackgroundComponent",
+              "TemplateRUID": "794ad8421e2543d8a6d2c70307637450",
+              "Type": 1,
+              "Enable": true
+            }
+          ],
+          "@version": 1
+        }
+      },
+      {
+        "id": "73007fee-4e0c-4e8c-b520-3f5a67a54876",
+        "path": "/maps/reinforcement/MapleMapLayer",
+        "componentNames": "MOD.Core.MapLayerComponent",
+        "jsonString": {
+          "name": "MapleMapLayer",
+          "path": "/maps/reinforcement/MapleMapLayer",
+          "nameEditable": false,
+          "enable": true,
+          "visible": true,
+          "localize": false,
+          "displayOrder": 1,
+          "pathConstraints": "///",
+          "revision": 1,
+          "origin": {
+            "type": "Model",
+            "entry_id": "maplemaplayer",
+            "sub_entity_id": null,
+            "root_entity_id": null,
+            "replaced_model_id": null
+          },
+          "modelId": "maplemaplayer",
+          "@components": [
+            {
+              "@type": "MOD.Core.MapLayerComponent",
+              "IsVisible": true,
+              "LayerSortOrder": 0,
+              "Locked": false,
+              "MapLayerName": "Layer1",
+              "Thumbnail": "",
+              "Enable": true
+            }
+          ],
+          "@version": 1
+        }
+      },
+      {
+        "id": "c5ffadf7-3f89-42aa-8831-09eaee6b83a4",
+        "path": "/maps/reinforcement/TileMap",
+        "componentNames": "MOD.Core.TransformComponent,MOD.Core.TileMapComponent",
+        "jsonString": {
+          "name": "TileMap",
+          "path": "/maps/reinforcement/TileMap",
+          "nameEditable": false,
+          "enable": true,
+          "visible": true,
+          "localize": false,
+          "displayOrder": 2,
+          "pathConstraints": "///",
+          "revision": 1,
+          "origin": {
+            "type": "Model",
+            "entry_id": "tilemap",
+            "sub_entity_id": null,
+            "root_entity_id": null,
+            "replaced_model_id": null
+          },
+          "modelId": "tilemap",
+          "@components": [
+            {
+              "@type": "MOD.Core.TransformComponent",
+              "Rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "Position": {
+                "x": -0.225,
+                "y": -0.15,
+                "z": 1000.0
+              },
+              "QuaternionRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+              },
+              "ZRotation": 0.0,
+              "Enable": true
+            },
+            {
+              "@type": "MOD.Core.TileMapComponent",
+              "IsOddGridPosition": false,
+              "SortingLayer": "MapLayer0",
+              "TileMapVersion": 1,
+              "TileSetRUID": {
+                "DataId": "e9029a93062b4a05a5d0a1bba854b12f"
+              },
+              "Tiles": [],
+              "Enable": true
+            }
+          ],
+          "@version": 1
+        }
+      },
+      {
+        "id": "e25a2ae7-85e8-4e1a-8cea-813646a90225",
+        "path": "/maps/reinforcement/foothold-3283",
+        "componentNames": "MOD.Core.TransformComponent,MOD.Core.SpriteRendererComponent,MOD.Core.CustomFootholdComponent",
+        "jsonString": {
+          "name": "foothold-3283",
+          "path": "/maps/reinforcement/foothold-3283",
+          "nameEditable": true,
+          "enable": true,
+          "visible": true,
+          "localize": false,
+          "displayOrder": 3,
+          "pathConstraints": "///",
+          "revision": 1,
+          "origin": {
+            "type": "Model",
+            "entry_id": "Foothold",
+            "sub_entity_id": null,
+            "root_entity_id": "e25a2ae7-85e8-4e1a-8cea-813646a90225",
+            "replaced_model_id": null
+          },
+          "modelId": "foothold",
+          "@components": [
+            {
+              "@type": "MOD.Core.TransformComponent",
+              "Position": {
+                "x": -4.51162338,
+                "y": -0.157829762,
+                "z": 999.999
+              },
+              "QuaternionRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+              },
+              "Enable": true
+            },
+            {
+              "@type": "MOD.Core.SpriteRendererComponent",
+              "ActionSheet": {},
+              "EndFrameIndex": 2147483647,
+              "RenderSetting": 0,
+              "SortingLayer": "MapLayer0",
+              "SpriteRUID": "07c75375895041ce9835de935d7b73b7",
+              "StartFrameIndex": 0,
+              "Enable": true
+            },
+            {
+              "@type": "MOD.Core.CustomFootholdComponent",
+              "edgeLists": [
+                [
+                  {
+                    "x": -0.23,
+                    "y": 0.57
+                  },
+                  {
+                    "x": 3.63,
+                    "y": 0.57
+                  }
+                ],
+                [
+                  {
+                    "x": 1.81,
+                    "y": 0.81
+                  },
+                  {
+                    "x": 3.08,
+                    "y": 0.81
+                  }
+                ],
+                [
+                  {
+                    "x": 2.02,
+                    "y": 1.02
+                  },
+                  {
+                    "x": 3.29,
+                    "y": 1.02
+                  }
+                ],
+                [
+                  {
+                    "x": 2.23,
+                    "y": 1.23
+                  },
+                  {
+                    "x": 3.5,
+                    "y": 1.23
+                  }
+                ],
+                [
+                  {
+                    "x": 0.4,
+                    "y": 0.78
+                  },
+                  {
+                    "x": 1.02,
+                    "y": 0.78
+                  }
+                ],
+                [
+                  {
+                    "x": -1.05,
+                    "y": 1.74
+                  },
+                  {
+                    "x": 1.93,
+                    "y": 1.74
+                  }
+                ],
+                [
+                  {
+                    "x": -0.72,
+                    "y": 2.37
+                  },
+                  {
+                    "x": 0.14,
+                    "y": 2.37
+                  }
+                ],
+                [
+                  {
+                    "x": 0.43,
+                    "y": 2.25
+                  },
+                  {
+                    "x": 1.37,
+                    "y": 2.25
+                  }
+                ],
+                [
+                  {
+                    "x": 0.6,
+                    "y": 2.65
+                  },
+                  {
+                    "x": 1.32,
+                    "y": 2.65
+                  }
+                ],
+                [
+                  {
+                    "x": -3.24,
+                    "y": 1.23
+                  },
+                  {
+                    "x": -0.48,
+                    "y": 1.23
+                  }
+                ],
+                [
+                  {
+                    "x": -3.22,
+                    "y": 2.45
+                  },
+                  {
+                    "x": -2.22,
+                    "y": 2.45
+                  }
+                ],
+                [
+                  {
+                    "x": -2.11,
+                    "y": 2.45
+                  },
+                  {
+                    "x": -1.11,
+                    "y": 2.45
+                  }
+                ],
+                [
+                  {
+                    "x": -3.22,
+                    "y": 1.87
+                  },
+                  {
+                    "x": -2.22,
+                    "y": 1.87
+                  }
+                ],
+                [
+                  {
+                    "x": -2.11,
+                    "y": 1.87
+                  },
+                  {
+                    "x": -1.11,
+                    "y": 1.87
+                  }
+                ],
+                [
+                  {
+                    "x": -3.25,
+                    "y": 3.76
+                  },
+                  {
+                    "x": -3.25,
+                    "y": -3.05
+                  },
+                  {
+                    "x": 3.64,
+                    "y": -3.05
+                  },
+                  {
+                    "x": 3.64,
+                    "y": 3.0
+                  }
+                ],
+                [
+                  {
+                    "x": -3.24,
+                    "y": 0.03
+                  },
+                  {
+                    "x": -0.48,
+                    "y": 0.03
+                  }
+                ],
+                [
+                  {
+                    "x": -3.24,
+                    "y": -1.17
+                  },
+                  {
+                    "x": -0.48,
+                    "y": -1.17
+                  }
+                ],
+                [
+                  {
+                    "x": -3.2,
+                    "y": 0.56
+                  },
+                  {
+                    "x": -2.83,
+                    "y": 0.56
+                  }
+                ],
+                [
+                  {
+                    "x": -3.01,
+                    "y": -0.53
+                  },
+                  {
+                    "x": -2.28,
+                    "y": -0.53
+                  }
+                ],
+                [
+                  {
+                    "x": -2.15,
+                    "y": -0.83
+                  },
+                  {
+                    "x": -1.59,
+                    "y": -0.83
+                  }
+                ],
+                [
+                  {
+                    "x": -1.59,
+                    "y": -0.87
+                  },
+                  {
+                    "x": -1.18,
+                    "y": -0.87
+                  }
+                ],
+                [
+                  {
+                    "x": -3.1,
+                    "y": -2.55
+                  },
+                  {
+                    "x": -1.81,
+                    "y": -2.55
+                  }
+                ],
+                [
+                  {
+                    "x": -2.84,
+                    "y": -2.04
+                  },
+                  {
+                    "x": -2.01,
+                    "y": -2.04
+                  }
+                ],
+                [
+                  {
+                    "x": -0.21,
+                    "y": -2.82
+                  },
+                  {
+                    "x": 0.72,
+                    "y": -2.82
+                  }
+                ],
+                [
+                  {
+                    "x": 0.88,
+                    "y": -1.58
+                  },
+                  {
+                    "x": 2.36,
+                    "y": -1.58
+                  }
+                ]
+              ],
+              "Enable": true
+            }
+          ],
+          "@version": 1
+        }
+      },
+      {
+        "id": "11272692-ff19-408c-a63a-e8a37355cd0f",
+        "path": "/maps/reinforcement/foothold-2684",
+        "componentNames": "MOD.Core.TransformComponent,MOD.Core.SpriteRendererComponent,MOD.Core.CustomFootholdComponent",
+        "jsonString": {
+          "name": "foothold-2684",
+          "path": "/maps/reinforcement/foothold-2684",
+          "nameEditable": true,
+          "enable": true,
+          "visible": true,
+          "localize": false,
+          "displayOrder": 4,
+          "pathConstraints": "///",
+          "revision": 1,
+          "origin": {
+            "type": "Model",
+            "entry_id": "Foothold",
+            "sub_entity_id": null,
+            "root_entity_id": "11272692-ff19-408c-a63a-e8a37355cd0f",
+            "replaced_model_id": null
+          },
+          "modelId": "foothold",
+          "@components": [
+            {
+              "@type": "MOD.Core.TransformComponent",
+              "Position": {
+                "x": -13.0755081,
+                "y": -0.9613683,
+                "z": 999.999
+              },
+              "QuaternionRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+              },
+              "Enable": true
+            },
+            {
+              "@type": "MOD.Core.SpriteRendererComponent",
+              "ActionSheet": {},
+              "EndFrameIndex": 2147483647,
+              "RenderSetting": 0,
+              "SortingLayer": "MapLayer0",
+              "SpriteRUID": "7d69194c21ee4cde9f448698e2ba3690",
+              "StartFrameIndex": 0,
+              "Enable": true
+            },
+            {
+              "@type": "MOD.Core.CustomFootholdComponent",
+              "edgeLists": [
+                [
+                  {
+                    "x": -3.17,
+                    "y": 0.31
+                  },
+                  {
+                    "x": -2.71,
+                    "y": 0.31
+                  },
+                  {
+                    "x": -2.71,
+                    "y": 0.99
+                  },
+                  {
+                    "x": -3.17,
+                    "y": 0.99
+                  },
+                  {
+                    "x": -3.17,
+                    "y": 0.31
+                  }
+                ]
+              ],
+              "Enable": true
+            }
+          ],
+          "@version": 1
+        }
+      }
+    ]
+  }
+}
